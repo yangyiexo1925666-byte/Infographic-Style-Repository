@@ -30,7 +30,7 @@
 - 常见误读、适用边界与替代图表；
 - 至少一个可追溯案例及来源。
 
-## 参考源码
+## 已关联案例\n\n- [CASE-0012｜Streaming Wars](../02-信息图形类型案例/06-比较型-Comparison/案例/CASE-0012-Streaming-Wars/分析.md)：径向条形图（Radial Bar Chart）用于多平台订阅规模的并列定量比较。该案例仅作为图形结构观察；原始数据、各平台统计定义及长度映射规则待核实。\n\n## 参考源码
 
 - [RAWGraphs App](https://github.com/rawgraphs/rawgraphs-app)
 - [RAWGraphs Charts](https://github.com/rawgraphs/rawgraphs-charts)
