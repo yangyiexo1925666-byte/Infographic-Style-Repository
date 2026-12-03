@@ -7,3 +7,4 @@
 ## 已归档案例
 
 - [CASE-0007｜Global Carbon Footprint](./CASE-0007-Global-Carbon-Footprint/分析.md)：主归属编目型；以打包气泡面积比较各国排放总量，区域色彩作为分类变量。统计年份、单位、原始数值和数据来源待核实。
+\n- [CASE-0012｜Streaming Wars](./CASE-0012-Streaming-Wars/分析.md)：比较型表现标签；以径向条形图比较多平台订阅规模。图面注明 FIPP Company Earnings Reports（截至 2021 年 2 月），各平台指标口径与原始数据待核实。\n
