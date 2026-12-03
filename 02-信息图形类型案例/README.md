@@ -7,7 +7,7 @@
 | 编号 | 表现标签 | 说明 |
 |---|---|---|
 | 01 | [混合型 Mixed Charts](./01-混合型-Mixed-Charts/00-标签说明.md) | 多种图表、图像与文字组合 |
-| 02 | [文字型/列表型 Informational / List](./02-文字型列表型-Informational-List/00-标签说明.md) | 清单、说明、知识点和条目 |
+| 02 | [文字型/列表型 Informational / List](./02-文本可视化-Text-Visualization/00-标签说明.md) | 清单、说明、知识点和条目 |
 | 03 | [时间轴型 Timeline](./03-时间轴型-Timeline/00-标签说明.md) | 时间或阶段序列的视觉呈现 |
 | 04 | [示意图型 How-to](./04-示意图型-How-to/00-标签说明.md) | 构件、动作、步骤与操作解释 |
 | 05 | [流程图型 Process](./05-流程图型-Process/00-标签说明.md) | 节点、步骤、转移和依赖关系 |
