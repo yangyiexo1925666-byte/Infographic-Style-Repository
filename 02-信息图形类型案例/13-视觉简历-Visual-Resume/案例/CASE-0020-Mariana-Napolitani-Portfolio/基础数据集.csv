@@ -1,0 +1,24 @@
+person_id,name,profession
+P001,Mariana Napolitani,UI/UX Designer
+
+project_id,project_name,project_category
+PR001,Lunar,Fintech Dashboard
+PR002,Nexora,Product Website
+PR003,Aurora,Mobile Experience
+
+skill_id,skill_name,displayed_percentage
+S001,User Research,90
+S002,UI/UX Design,95
+S003,Prototyping,85
+S004,Design Systems,90
+S005,Visual Design,85
+
+metric_id,metric_name,displayed_value,unit
+M001,Years of Experience,5,years
+M002,Projects Completed,40,projects
+M003,Happy Clients,25,clients
+
+contact_id,contact_type,contact_value
+C001,Email,hello@mariananapolitani.com
+C002,Website,mariananapolitani.com
+C003,Location,Anywhere in the world
