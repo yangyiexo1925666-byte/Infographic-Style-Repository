@@ -1,2 +1,15 @@
-step_id,step_name,sequence,description,input_material,output_material,illustration_reference
-,,,,,,
+stage_id,stage_name,sequence,process_branch,input_material,operation,output_material,source,evidence_status
+S01,育苗与种植,1,common,咖啡种子,播种并培育咖啡树,咖啡植株,Coffee Association of Canada - From Seed to Cup,行业流程参考
+S02,采收,2,common,成熟咖啡果实,采摘成熟果实并初步收集,鲜咖啡果,FAO Arabica coffee manual Chapter 6,行业流程参考
+S03,初选与分拣,3,common,鲜咖啡果,去除杂质并按成熟度或密度初筛,待加工咖啡果,FAO Arabica coffee manual Chapter 6,行业流程参考
+S04A,自然处理,4,natural,完整咖啡果,整果干燥后脱壳,生豆,FAO Arabica coffee manual Chapter 6; ITC The Coffee Guide 2021,加工分支
+S04B,水洗处理,4,washed,咖啡果,去皮去果肉后发酵或机械去胶并清洗,湿羊皮纸咖啡,FAO Arabica coffee manual Chapter 6; ITC The Coffee Guide 2021,加工分支
+S04C,蜜处理或半水洗,4,honey_semiwashed,咖啡果,去除果皮并保留部分果胶进行后续干燥,带果胶咖啡,ITC The Coffee Guide 2021,加工分支
+S05,干燥,5,all_branches,整果或带羊皮纸/果胶咖啡,日晒或机械干燥至适宜含水状态,干燥咖啡,FAO Arabica coffee manual Chapter 6,行业流程参考
+S06,脱壳与清理,6,common,干燥咖啡,去除干燥果皮或羊皮纸层并清理,清洁生豆,FAO Arabica coffee manual Chapter 6,行业流程参考
+S07,分级与筛选,7,common,清洁生豆,按尺寸密度颜色及缺陷筛选,分级生豆,FAO Arabica coffee manual Chapter 6,行业流程参考
+S08,储存与运输出口,8,common,分级生豆,包装储存并运输至贸易或烘焙端,流通中的生豆,Coffee Association of Canada - From Seed to Cup; FAO Chapter 6,行业流程参考
+S09,杯测与质量评估,9,quality_control,咖啡样品,样品烘焙并杯测评估品质,质量评价结果,Coffee Association of Canada - From Seed to Cup,行业流程参考;可重复发生
+S10,烘焙,10,common,生豆,控制热量与时间进行烘焙,熟咖啡豆,Coffee Association of Canada - From Seed to Cup,行业流程参考
+S11,研磨,11,common,熟咖啡豆,按冲煮方式研磨,咖啡粉,Coffee Association of Canada - From Seed to Cup,行业流程参考
+S12,冲煮,12,common,咖啡粉与水,通过水萃取风味物质,咖啡饮品,Coffee Association of Canada - From Seed to Cup,行业流程参考
