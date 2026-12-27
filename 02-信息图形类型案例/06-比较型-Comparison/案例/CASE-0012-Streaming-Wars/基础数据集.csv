@@ -1,0 +1,16 @@
+record_id,platform_name,service_category,subscriber_count_millions,comparison_count_millions,growth_percent,period_label,source_note,transcription_status
+S001,Netflix,video,204,152,34,"Q4 2020 vs Q4 2019","FIPP Company Earnings Reports as of Feb 2021",visible_transcription
+S002,Amazon Prime Video,video,150,,100,,"FIPP Company Earnings Reports as of Feb 2021",visible_transcription
+S003,Spotify,audio,144,,44,,"FIPP Company Earnings Reports as of Feb 2021",visible_transcription
+S004,Tencent Video,video,120,,28,,"FIPP Company Earnings Reports as of Feb 2021",visible_transcription
+S005,iQIYI,video,119,,19,,"FIPP Company Earnings Reports as of Feb 2021",visible_transcription
+S006,Youku,video,90,82,10,,"FIPP Company Earnings Reports as of Feb 2021",visible_transcription
+S007,Disney+,video,95,,,new,"FIPP Company Earnings Reports as of Feb 2021",visible_transcription
+S008,Apple Music,audio,68,60,14,,"FIPP Company Earnings Reports as of Feb 2021",visible_transcription
+S009,Hulu,video,39,28,39,,"FIPP Company Earnings Reports as of Feb 2021",visible_transcription
+S010,Eros Now,video,36,19,93,,"FIPP Company Earnings Reports as of Feb 2021",visible_transcription
+S011,SiriusXM,audio,34,29,17,,"FIPP Company Earnings Reports as of Feb 2021",visible_transcription
+S012,ESPN+,video,12,,,,"FIPP Company Earnings Reports as of Feb 2021",visible_transcription
+S013,Apple TV+,video,10,,,new,"FIPP Company Earnings Reports as of Feb 2021",visible_transcription
+S014,DAZN,sports_streaming,8,,100,,"FIPP Company Earnings Reports as of Feb 2021",visible_transcription
+S015,Pandora,audio,6,,,,"FIPP Company Earnings Reports as of Feb 2021",visible_transcription
