@@ -1,2 +1,2 @@
-node_id,parent_node_id,taxon_name,taxonomic_rank,branch_depth,interaction_state
-,,,,,
+node_id,parent_node_id,taxon_name,taxonomic_rank,branch_depth,divergence_time,trait_id,source_dataset,evidence_status
+,,,,,,,,
