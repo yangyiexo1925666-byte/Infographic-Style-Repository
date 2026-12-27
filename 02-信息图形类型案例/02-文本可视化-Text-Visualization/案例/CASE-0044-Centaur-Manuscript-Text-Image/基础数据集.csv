@@ -1,2 +1,6 @@
-text_unit_id,latin_text,star_reference,image_position,semantic_role
-,,,,
+record_id,manuscript_shelfmark,folio,object,text_layer,star_count,visual_position,visual_function,source,evidence_status
+R01,Harley MS 647,12r,Centaurus,Hyginus scholia,29,人马身体内部,说明文本并形成图像肌理,Kristen Lippincott manuscript description,研究者描述统计
+R02,Harley MS 647,12r,Lupus,Hyginus scholia,15,半人马手持兔形象,附属星座对象及文字/星点对应,Kristen Lippincott manuscript description,研究者描述统计
+R03,Harley MS 647,12r,Centaurus total,星数标注 XLIIII,44,半人马尾部下方,对象总数标签,folio description,页面标注
+R04,Harley MS 647,12r,Cicero Aratea verse,Cicero诗文,,"页面底部",古典诗文语境,Kristen Lippincott manuscript description,页面结构描述
+R05,Harley MS 647,12r,Centaurus label,CENTAURS,,"星座图像附近",对象名称标识,Kristen Lippincott manuscript description,页面结构描述
