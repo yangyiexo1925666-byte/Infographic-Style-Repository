@@ -1,2 +1,8 @@
-fact_id,topic,description,visual_element,location,source_reference
-,,,,,
+fact_id,topic,fact_value,unit,temporal_stage,visual_form,spatial_anchor,source_reference
+F01,landmark_identity,Delicate Arch,,,"主视觉插画","画面中心；Arches National Park, Utah","设计师官方项目页与最终海报视觉"
+F02,climbing_restriction,Climbing Banned,,,"文字标注+线描图标","左上侧信息条目","最终海报视觉；具体政策来源待核"
+F03,bird_migration,White-throated Swifts migrate 1,800,miles,,"文字标注+迁徙路线示意","右上侧信息条目","最终海报视觉；鸟类数据来源待核"
+F04,geological_formation,Penetration,,,阶段示意图,"底部形成过程序列","最终海报视觉；专业术语与阶段定义待核"
+F05,geological_formation,Fin,,,阶段示意图,"底部形成过程序列","最终海报视觉；专业术语与阶段定义待核"
+F06,geological_formation,Window,,,阶段示意图,"底部形成过程序列","最终海报视觉；专业术语与阶段定义待核"
+F07,geological_formation,Arch,,,阶段示意图,"底部形成过程序列","最终海报视觉；专业术语与阶段定义待核"
