@@ -1,2 +1,22 @@
-office_name,fte_2017,fte_2018,fte_growth,reference_year
-,,,,
+office_name,fte_2017,fte_2018,change,data_status,source_reference
+Amsterdam,396,503,107,图中明确标注；change为计算值,Adyen H2 2018 Shareholder Letter
+San Francisco,80,99,19,图中明确标注；change为计算值,Adyen H2 2018 Shareholder Letter
+Singapore,33,52,19,图中明确标注；change为计算值,Adyen H2 2018 Shareholder Letter
+London,33,49,16,图中明确标注；change为计算值,Adyen H2 2018 Shareholder Letter
+São Paulo,41,47,6,图中明确标注；change为计算值,Adyen H2 2018 Shareholder Letter
+New York,20,27,7,图中明确标注；change为计算值,Adyen H2 2018 Shareholder Letter
+Berlin,18,23,5,图中明确标注；change为计算值,Adyen H2 2018 Shareholder Letter
+Paris,17,23,6,图中明确标注；change为计算值,Adyen H2 2018 Shareholder Letter
+Sydney,11,16,5,图中明确标注；change为计算值,Adyen H2 2018 Shareholder Letter
+Stockholm,4,9,5,图中明确标注；change为计算值,Adyen H2 2018 Shareholder Letter
+Shanghai,,,,图中出现名称但未标数值,Adyen H2 2018 Shareholder Letter图表
+Madrid,,,,图中出现名称但未标数值,Adyen H2 2018 Shareholder Letter图表
+Mexico City,,,,图中出现名称但未标数值,Adyen H2 2018 Shareholder Letter图表
+Brussels,,,,图中出现名称但未标数值,Adyen H2 2018 Shareholder Letter图表
+Melbourne,,,,图中出现名称但未标数值,Adyen H2 2018 Shareholder Letter图表
+Manchester,,,,图中出现名称但未标数值,Adyen H2 2018 Shareholder Letter图表
+San Jose,,,,图中出现名称但未标数值,Adyen H2 2018 Shareholder Letter图表
+Boston,,,,图中出现名称但未标数值,Adyen H2 2018 Shareholder Letter图表
+Milan,,,,图中出现名称但未标数值,Adyen H2 2018 Shareholder Letter图表
+Company total,668,873,205,官方股东信总量；change为计算值,Adyen H2 2018 Shareholder Letter
+Other,85,123,38,官方员工分布表汇总；不拆分到单个办公室,Adyen H2 2018 Shareholder Letter
