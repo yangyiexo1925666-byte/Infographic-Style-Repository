@@ -1,0 +1,6 @@
+entry_id,letter,topic_title,topic_domain,information_mode,visible_evidence,source_url,verification_status
+D,D,Distillation,Chemistry,process_diagram,"Distillation flask, condenser, numbered stages and labels",https://www.emily-maguire.com/the-infographic-alphabet/,verified_visual
+F,F,Flower Pollination,Biology,structure_and_process,"Flower anatomy with labeled parts and pollination stages",https://www.emily-maguire.com/the-infographic-alphabet/,verified_visual
+G,G,Global Warming,Climate Science,system_diagram_and_facts,"Earth and greenhouse-gas mechanism with comparative facts",https://www.emily-maguire.com/the-infographic-alphabet/,verified_visual
+P,P,Photosynthesis,Biology,process_diagram_and_facts,"Plant structure, numbered process and supporting comparisons",https://www.emily-maguire.com/the-infographic-alphabet/,verified_visual
+W,W,Water Cycle,Earth Science,cycle_diagram,"Evaporation, condensation, precipitation and runoff illustrated",https://www.emily-maguire.com/the-infographic-alphabet/,verified_visual
