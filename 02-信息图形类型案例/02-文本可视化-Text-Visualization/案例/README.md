@@ -15,3 +15,13 @@
 | CASE-0021 | Killjoys Chapter Six｜漫画章节文字视觉编排 | 层级型 | 超大字体、裁切叠压与图文混合；原图 JPG 已嵌入分析文档 |
 
 案例目录：[CASE-0021](./CASE-0021-Killjoys-Chapter-Six/分析.md)
+
+## 字母表型基础逻辑案例
+
+| CASE | 案例 | 基础逻辑 | 说明 |
+|---|---|---|---|
+| CASE-0052 | Branding A to Z Promotion | 字母表型 | 26个品牌术语构成互动词汇表；原图未上传，来源和数据已核验 |
+| CASE-0053 | The Infographic Alphabet | 字母表型 | 科学主题 A–Z 插画解释系列；WIP，当前仅转录5个可见主题 |
+
+- [CASE-0052](./CASE-0052-Branding-A-to-Z/分析.md)
+- [CASE-0053](./CASE-0053-The-Infographic-Alphabet/分析.md)
